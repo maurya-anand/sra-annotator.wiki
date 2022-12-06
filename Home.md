@@ -21,7 +21,7 @@ sra-metadata-explorer -q QUERY [-o OUTPUT] [-m {quick,full}] [-f] [-h]
 |-h   |  --help     |       |Show this help message and exit.                                                                                                                                                                                                                                                |
 
 
-## Troubleshooting
+# Troubleshooting
 
 -   Check your internet connection.
 
