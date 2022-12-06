@@ -31,6 +31,21 @@ sra-metadata-explorer -q <QUERY> [-o <OUTPUT>] [-m <quick or full>] [-f] [-h]
 |-h   |  --help     |       |Show this help message and exit. |
 
 
+# Output
+
+* The tool organizes the output in 3 folders: 
+  * `sra_browser/fastq_source` contains the bash script to download the raw fastq files. These files are generated when `-f` argument is enabled.
+  * `sra_browser/metadata_json` contains the run-level metadata of each SRA run accession in `.json` format. These files are generated when either `-m quick` or `-m full` is enabled.
+  * `sra_browser/metadata_text` contains the run-level and sample-level metadata of each SRA run accession in `.csv` format. This takes longer than the `-m quick` mode. These files are generated when `-m full` is enabled.
+
+
+# Troubleshooting
+
+-   Check your internet connection.
+
+-   Find the `failed_to_parse.txt` file in the output directory. It contains a list of run accessions that most likely have incorrect or missing metadata in SRA.
+
+
 # Troubleshooting
 
 -   Check your internet connection.
