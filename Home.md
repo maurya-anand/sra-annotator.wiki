@@ -28,7 +28,7 @@ sra-metadata-explorer -q <QUERY> [-o <OUTPUT>] [-m <quick or full>] [-f] [-h]
 |-o   | --output    |pwd    |Output directory to store the results. <br /> (default: `pwd`) |
 |-m   |  --mode     |quick  |`quick` mode dumps the run level metadata, whereas `full` mode attempts to retrieve both the run level and sample level metadata. <br /> `full` converts the metadata from JSON to CSV for each run accession. `full` mode might not work with all complex queries. <br /> (default: `quick`) |
 |-f   |  --fastq    |       |Locate the web address to the raw data and generate a script to download the fastq file(s). Depending on the number of fastq files to be searched, this can take some time. <br /> (disabled by default) |
-|-h   |  --help     |       |Show this help message and exit. |
+|-h   |  --help     |       |Show the usage instructions. |
 
 
 # Output
