@@ -20,9 +20,9 @@ sra-metadata-explorer -q <QUERY> [-o <OUTPUT>] [-m <quick or full>] [-f] [-h]
 * `-q` is mandatory
 * arguments shown in `[]` are optional
 
-# Arguments
+# Options
 
-|short|  long       |default|description |
+|Short|  Long       |Default|Details     |
 |-----|--------     |-------|------------|
 |-q   |  --query    |       |Query string to search the SRA. Please use quotes '' if the query contains multiple words. eg: `PRJNA868738` <br /> `SRR15736787` <br /> `'PRJNA761299 OR SRR15736787'` <br /> `'trna[Text Word] AND "Danio rerio"[Organism]'` <br /> `'(2008[Publication Date] : 2009[Publication Date]) AND "arabidopsis thaliana"[Organism]'` <br /> `'petals[Text Word] AND Arabidopsis thaliana[Organism]'` <br /> Please refer <https://www.ncbi.nlm.nih.gov/sra/docs/srasearch/> to learn more about basic and advanced search in NCBI SRA. <br /> (required) |
 |-o   | --output    |pwd    |Output directory to store the results. <br /> (default: `pwd`) |
