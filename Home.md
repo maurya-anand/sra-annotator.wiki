@@ -44,10 +44,3 @@ sra-metadata-explorer -q <QUERY> [-o <OUTPUT>] [-m <quick or full>] [-f] [-h]
 -   Check your internet connection.
 
 -   Find the `failed_to_parse.txt` file in the output directory. It contains a list of run accessions that most likely have incorrect or missing metadata in SRA.
-
-
-# Troubleshooting
-
--   Check your internet connection.
-
--   Find the `failed_to_parse.txt` file in the output directory. It contains a list of run accessions that most likely have incorrect or missing metadata in SRA.
