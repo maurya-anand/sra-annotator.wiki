@@ -1,7 +1,7 @@
 # Requirements:
 `Python 3.x`
 
-User is free to install the dependencies in base environment or setup a new virtual environment.
+> The user is free to install the dependencies in base environment or setup a new virtual environment.
 
 # Installation:
 
