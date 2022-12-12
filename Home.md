@@ -15,7 +15,7 @@ pip3 install -r requirements.txt
 # Usage:
 
 ``` bash
-sra-metadata-explorer -q <QUERY> [-o <OUTPUT>] [-m <quick or full>] [-f] [-h]
+sra-annotator -q <QUERY> [-o <OUTPUT>] [-m <quick or full>] [-f] [-h]
 ```
 * `-q` is mandatory
 * arguments shown in `[]` are optional
