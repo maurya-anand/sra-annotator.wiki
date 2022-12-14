@@ -45,4 +45,6 @@ sra-annotator [-q] [-o OUTPUT] [-m {quick,full}] [-f] [-d DICTIONARY] [-v] [-h] 
 
 -   Check your internet connection.
 
+-   Try simplifying the search term.
+
 -   Find the `failed_to_parse.txt` file in the output directory. It contains a list of run accessions that most likely have incorrect or missing annotation in SRA.
