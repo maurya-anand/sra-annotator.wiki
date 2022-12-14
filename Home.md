@@ -15,19 +15,20 @@ pip3 install -r requirements.txt
 # Usage:
 
 ``` bash
-sra-annotator -q <QUERY> [-o <OUTPUT>] [-m <quick or full>] [-f] [-h]
+sra-annotator [-q] [-o OUTPUT] [-m {quick,full}] [-f] [-d DICTIONARY] [-v] [-h] query
 ```
-* `-q` is mandatory
-* arguments shown in `[]` are optional
+* User must specify a query term or use `-q` to input a list of SRA accessions. An input file or search keyword is required.
+* arguments shown in `[]` are optional.
 
 # Options
 
 |Short|  Long       |Default|Details     |
 |-----|--------     |-------|------------|
-|-q   |  --query    |       |Query string to search the SRA. Please use quotes '' if the query contains multiple words. eg: `PRJNA868738` <br /> `SRR15736787` <br /> `'PRJNA761299 OR SRR15736787'` <br /> `'trna[Text Word] AND "Danio rerio"[Organism]'` <br /> `'(2008[Publication Date] : 2009[Publication Date]) AND "arabidopsis thaliana"[Organism]'` <br /> `'petals[Text Word] AND Arabidopsis thaliana[Organism]'` <br /> Please refer <https://www.ncbi.nlm.nih.gov/sra/docs/srasearch/> to learn more about basic and advanced search in NCBI SRA. <br /> (required) |
+|-q   |  --query    |       |Query string to search the SRA. Please use quotes '' if the query contains multiple words. eg: `PRJNA868738` <br /> `SRR15736787` <br /> `'PRJNA761299 OR SRR15736787'` <br /> `'trna[Text Word] AND "Danio rerio"[Organism]'` <br /> `'(2008[Publication Date] : 2009[Publication Date]) AND "arabidopsis thaliana"[Organism]'` <br /> `'petals[Text Word] AND Arabidopsis thaliana[Organism]'` <br /> Please refer <https://www.ncbi.nlm.nih.gov/sra/docs/srasearch/> to learn more about basic and advanced search in NCBI SRA. <br /> This option can also accept a list of SRA accessions in a plain text file.  Please make sure that the file contains one accession per line. <br /> (required) |
 |-o   | --output    |pwd    |Output directory to store the results. <br /> (default: `pwd`) |
 |-m   |  --mode     |quick  |`quick` mode dumps the run level annotation, whereas `full` mode attempts to retrieve both the run level and sample level annotation. <br /> `full` converts the annotation from JSON to CSV for each run accession. `full` mode might not work with all complex queries. <br /> (default: `quick`) |
 |-f   |  --fastq    |       |Locate the web address to the raw data and generate a script to download the fastq file(s). Depending on the number of fastq files to be searched, this can take some time. <br /> (disabled by default) |
+|`-d`|`--dictionary`|       |Use the designated keywords from the file to identify the samples.    |
 |-h   |  --help     |       |Show the usage instructions. |
 
 
