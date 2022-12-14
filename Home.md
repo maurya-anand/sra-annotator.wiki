@@ -38,7 +38,7 @@ sra-annotator [-q] [-o OUTPUT] [-m {quick,full}] [-f] [-d DICTIONARY] [-v] [-h] 
   * `sra_data/fastq_source` contains the bash script to download the raw fastq files. These files are generated when `-f` argument is enabled.
   * `sra_data/annotation_json` contains the run-level annotation of each SRA run accession in `.json` format. These files are generated when either `-m quick` or `-m full` is enabled.
   * `sra_data/annotation_text` contains the run-level and sample-level annotation of each SRA run accession in `.csv` format. This takes longer than the `-m quick` mode. These files are generated when `-m full` is enabled.
-  * `sra_data/keyword_hits.csv` is created when the option `-d` is used. SRA entries that match a specific keyword are listed beneath the corresponding header in the file. The keys provided in the dictionary's JSON file are used as headers. 
+  * `sra_data/keyword_hits.csv` is created when the option `-d` is used. SRA entries that match a specific keyword are listed beneath the corresponding header in the file. The keys provided in the JSON file are used as headers in this output file. 
 
 
 # Troubleshooting
