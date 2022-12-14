@@ -5,7 +5,7 @@
 
 > The user is free to install the dependencies in the base environment or setup a new virtual environment.
 
-Use the `requirements.txt` provided in the package to install all the dependencies.
+Download or clone the repository and use the `requirements.txt` provided in the package to install all the dependencies.
 
 ```
 pip3 install -r requirements.txt
