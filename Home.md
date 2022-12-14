@@ -28,7 +28,7 @@ sra-annotator [-q] [-o OUTPUT] [-m {quick,full}] [-f] [-d DICTIONARY] [-v] [-h] 
 |-o   | --output    |pwd    |Output directory to store the results. <br /> (default: `pwd`) |
 |-m   |  --mode     |quick  |`quick` mode dumps the run level annotation, whereas `full` mode attempts to retrieve both the run level and sample level annotation. <br /> `full` converts the annotation from JSON to CSV for each run accession. `full` mode might not work with all complex queries. <br /> (default: `quick`) |
 |-f   |  --fastq    |       |Locate the web address to the raw data and generate a script to download the fastq file(s). Depending on the number of fastq files to be searched, this can take some time. <br /> (disabled by default) |
-|`-d`|`--dictionary`|       |Use the designated keywords from the JSON file to identify the samples.    |
+| -d | --dictionary |       |Use the designated keywords from the JSON file to identify the samples.    |
 |-h   |  --help     |       |Show the usage instructions. |
 
 
