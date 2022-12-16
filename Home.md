@@ -21,7 +21,7 @@ pip3 install -r requirements.txt
 sra-annotator [-q] [-o OUTPUT] [-m {quick,full}] [-f] [-d DICTIONARY] [-v] [-h] query
 ```
 * User must specify a query term or use `-q` to input a list of SRA accessions. An input file or a search keyword is a required parameter.
-* arguments shown in `[]` are optional.
+* Arguments shown in `[]` are optional.
 
 Examples:
 
