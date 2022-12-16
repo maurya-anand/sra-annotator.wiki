@@ -60,7 +60,7 @@ sra-annotator -q example/sra-accn-list.txt -m full -f
 
 # Output
 
-* The tool organizes the output in 3 folders: 
+The tool organizes the output in 3 folders: 
   * `sra_data/fastq_source` contains the bash script to download the raw fastq files (paired-end or single-end). These files are generated when `-f` argument is enabled.
   * `sra_data/annotation_json` contains the run-level annotation of each SRA run accession in `.json` format. These files are generated when either `-m quick` or `-m full` is enabled.
   * `sra_data/annotation_text` contains the run-level and sample-level annotation of each SRA run accession in `.csv` format. This takes longer than the `-m quick` mode. These files are generated when `-m full` is enabled.
