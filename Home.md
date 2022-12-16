@@ -24,18 +24,18 @@ sra-annotator [-q] [-o OUTPUT] [-m {quick,full}] [-f] [-d DICTIONARY] [-v] [-h] 
 
 |Short|  Long       |Default|Details     |
 |-----|--------     |-------|------------|
-|-q   |  --query    |       |Query string to search the SRA. Please use quotes '' if the query contains multiple words. eg: `PRJNA868738` <br /> `SRR15736787` <br /> `'PRJNA761299 OR SRR15736787'` <br /> `'trna[Text Word] AND "Danio rerio"[Organism]'` <br /> `'(2008[Publication Date] : 2009[Publication Date]) AND "arabidopsis thaliana"[Organism]'` <br /> `'petals[Text Word] AND Arabidopsis thaliana[Organism]'` <br /> Please refer <https://www.ncbi.nlm.nih.gov/sra/docs/srasearch/> to learn more about basic and advanced search in NCBI SRA. <br />  This option can also accept a list of SRA accessions in a plain text file.  Please make sure that the file contains one accession per line. <br /> An example file containing the list of accession is provided in the `example/` directory. <br /> (required) |
-|-o   | --output    |pwd    |Output directory to store the results. <br /> (default: `pwd`) |
-|-m   |  --mode     |quick  |`quick` mode dumps the run level annotation, whereas `full` mode attempts to retrieve both the run level and sample level annotation. <br /> `full` converts the annotation from JSON to CSV for each run accession. `full` mode might not work with all complex queries. <br /> (default: `quick`) |
-|-f   |  --fastq    |       |Locate the web address to the raw data and generate a script to download the fastq file(s). Depending on the number of fastq files to be searched, this can take some time. <br /> (optional) |
-| -d | --dictionary |       |Use the designated keywords from the JSON file to identify the samples. <br /> Example: `{ "tissue": [flower, petals], "reagent": "trizol" }` . <br /> An example json file is provided in the `example/` directory. <br /> (optional) |
-|-h   |  --help     |       |Show the usage instructions. |
-
+|-q   |  --query    |(required)|Query string to search the SRA. Please use quotes '' if the query contains multiple words. eg: <br /> <br /> `PRJNA868738` <br /> `SRR15736787` <br /> `'PRJNA761299 OR SRR15736787'` <br /> `'trna[Text Word] AND "Danio rerio"[Organism]'` <br /> `'(2008[Publication Date] : 2009[Publication Date]) AND "arabidopsis thaliana"[Organism]'` <br /> `'petals[Text Word] AND Arabidopsis thaliana[Organism]'` <br /> <br /> Please refer <https://www.ncbi.nlm.nih.gov/sra/docs/srasearch/> to learn more about basic and advanced search in NCBI SRA. <br />  <br /> This option can also accept a list of SRA accessions in a plain text file.   <br />  <br /> Please make sure that the file contains one accession per line.  <br />  <br /> An example file containing the list of accession is provided in the `example/` directory. |
+|-o   | --output    |`pwd`    |Output directory to store the results.|
+|-m   |  --mode     |`quick`  |`quick` mode dumps the run level annotation, whereas `full` mode attempts to retrieve both the run level and sample level annotation. <br /> <br /> `full` converts the annotation from JSON to CSV for each run accession. <br /> <br /> `full` mode might not work with all complex queries. <br /> (default: `quick`) |
+|-f   |  --fastq    |(optional)|Locate the web address to the raw data and generate a script to download the fastq file(s). <br /> <br /> Depending on the number of fastq files to be searched, this can take some time. <br />  |
+| -d | --dictionary |(optional)|Use the designated keywords from the JSON file to identify the samples. <br /> <br /> Example: `{ "tissue": [flower, petals], "reagent": "trizol" }` . <br /> <br /> An example json file is provided in the `example/` directory. <br /> (optional) |
+|-h   |  --help     |(optional)|Show the usage instructions. |
+|-v   |  --version  |(optional)|Show the version. |
 
 # Output
 
 * The tool organizes the output in 3 folders: 
-  * `sra_data/fastq_source` contains the bash script to download the raw fastq files. These files are generated when `-f` argument is enabled.
+  * `sra_data/fastq_source` contains the bash script to download the raw fastq files (paired-end or single-end). These files are generated when `-f` argument is enabled.
   * `sra_data/annotation_json` contains the run-level annotation of each SRA run accession in `.json` format. These files are generated when either `-m quick` or `-m full` is enabled.
   * `sra_data/annotation_text` contains the run-level and sample-level annotation of each SRA run accession in `.csv` format. This takes longer than the `-m quick` mode. These files are generated when `-m full` is enabled.
   * `sra_data/keyword_hits.csv` is created when the option `-d` is used. SRA entries that match a specific keyword are listed beneath the corresponding header in the file. The keys provided in the JSON file are used as headers in this output file. 
