@@ -17,20 +17,20 @@ pip3 install -r requirements.txt
 ``` bash
 sra-annotator [-q] [-o OUTPUT] [-m {quick,full}] [-f] [-d DICTIONARY] [-v] [-h] query
 ```
-* User must specify a query term or use `-q` to input a list of SRA accessions. An input file or search keyword is required.
+* User must specify a query term or use `-q` to input a list of SRA accessions. An input file or a search keyword is a required parameter.
 * arguments shown in `[]` are optional.
 
 # Options
 
 |Short|  Long       |Default|Details     |
 |-----|--------     |-------|------------|
-|-q   |  --query    |(required)|Query string to search the SRA. Please use quotes '' if the query contains multiple words. eg: <br /> <br /> `PRJNA868738` <br /> `SRR15736787` <br /> `'PRJNA761299 OR SRR15736787'` <br /> `'trna[Text Word] AND "Danio rerio"[Organism]'` <br /> `'(2008[Publication Date] : 2009[Publication Date]) AND "arabidopsis thaliana"[Organism]'` <br /> `'petals[Text Word] AND Arabidopsis thaliana[Organism]'` <br /> <br /> Please refer <https://www.ncbi.nlm.nih.gov/sra/docs/srasearch/> to learn more about basic and advanced search in NCBI SRA. <br />  <br /> This option can also accept a list of SRA accessions in a plain text file.   <br />  <br /> Please make sure that the file contains one accession per line.  <br />  <br /> An example file containing the list of accession is provided in the `example/` directory. |
+|-q   |  --query    |**required**|Query string to search the SRA. Please use quotes '' if the query contains multiple words. eg: <br /> <br /> `PRJNA868738` <br /> `SRR15736787` <br /> `'PRJNA761299 OR SRR15736787'` <br /> `'trna[Text Word] AND "Danio rerio"[Organism]'` <br /> `'(2008[Publication Date] : 2009[Publication Date]) AND "arabidopsis thaliana"[Organism]'` <br /> `'petals[Text Word] AND Arabidopsis thaliana[Organism]'` <br /> <br /> Please refer <https://www.ncbi.nlm.nih.gov/sra/docs/srasearch/> to learn more about basic and advanced search in NCBI SRA. <br />  <br /> This option can also accept a list of SRA accessions in a plain text file.   <br />  <br /> Please make sure that the file contains one accession per line.  <br />  <br /> An example file containing the list of accession is provided in the `example/` directory. |
 |-o   | --output    |`pwd`    |Output directory to store the results.|
-|-m   |  --mode     |`quick`  |`quick` mode dumps the run level annotation, whereas `full` mode attempts to retrieve both the run level and sample level annotation. <br /> <br /> `full` converts the annotation from JSON to CSV for each run accession. <br /> <br /> `full` mode might not work with all complex queries. <br /> (default: `quick`) |
-|-f   |  --fastq    |(optional)|Locate the web address to the raw data and generate a script to download the fastq file(s). <br /> <br /> Depending on the number of fastq files to be searched, this can take some time. <br />  |
-| -d | --dictionary |(optional)|Use the designated keywords from the JSON file to identify the samples. <br /> <br /> Example: `{ "tissue": [flower, petals], "reagent": "trizol" }` . <br /> <br /> An example json file is provided in the `example/` directory. <br /> (optional) |
-|-h   |  --help     |(optional)|Show the usage instructions. |
-|-v   |  --version  |(optional)|Show the version. |
+|-m   |  --mode     |`quick`  |`quick` mode dumps the run level annotation, whereas `full` mode attempts to retrieve both the run level and sample level annotation. <br /> <br /> `full` converts the annotation from JSON to CSV for each run accession. <br /> <br /> `full` mode might not work with all complex queries. |
+|-f   |  --fastq    |optional|Locate the web address to the raw data and generate a script to download the fastq file(s). <br /> <br /> Depending on the number of fastq files to be searched, this can take some time. <br />  |
+| -d | --dictionary |optional|Use the designated keywords from the JSON file to identify the samples. <br /> <br /> Example: `{ "tissue": [flower, petals], "reagent": "trizol" }` . <br /> <br /> An example json file is provided in the `example/` directory.|
+|-h   |  --help     |        |Show the usage instructions. |
+|-v   |  --version  |        |Show the version. |
 
 # Output
 
