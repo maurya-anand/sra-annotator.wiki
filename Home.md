@@ -23,6 +23,12 @@ sra-annotator [-q] [-o OUTPUT] [-m {quick,full}] [-f] [-d DICTIONARY] [-v] [-h] 
 * User must specify a query term or use `-q` to input a list of SRA accessions. An input file or a search keyword is a required parameter.
 * arguments shown in `[]` are optional.
 
+Example:
+
+``` bash
+sra-annotator PRJNA868738
+```
+
 <br />
 
 # Input options
